@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/user_lab?serverTimezone=Asia/Shanghai
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+server:
+  port: 8080
