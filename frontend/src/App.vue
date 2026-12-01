@@ -89,6 +89,7 @@ onMounted(load)
 <style scoped>
 main { max-width: 850px; margin: 2rem auto;
   font-family: sans-serif; }
+.help { color: #4b5563; margin-top: -.5rem; }
 form { display: flex; flex-wrap: wrap;
   gap: .7rem; margin-bottom: 1rem; }
 table { border-collapse: collapse; width: 100%; }
