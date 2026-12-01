@@ -56,6 +56,7 @@ onMounted(load)
 <template>
   <main>
     <h1>用户管理</h1>
+    <p class="help">在此维护用户信息</p>
     <p v-if="error" role="alert">{{ error }}</p>
     <form @submit.prevent="save">
       <label>姓名
